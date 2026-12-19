@@ -1,3 +1,3 @@
-# Hi there, I'm Yashwanth Sai Arukuti 👋  
+# Hi there, I'm Yashwanth Sai  👋  
 
 - 📧 Email: Arukutiyash@gmail.com
